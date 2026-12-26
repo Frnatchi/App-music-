@@ -1,0 +1,6 @@
+{
+  "name": "الموسيقى",
+  "description": "مشغل موسيقى محلي مستوحى من Samsung Music مع خدمة تشغيل في الخلفية، تحكم من الإشعارات وشاشة القفل، قوائم تشغيل، ومُعادل صوت حقيقي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
